@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak
+venv.bak
+
+# Poetry
+.poetry-virtualenvs/
+
+# Databases
+teeo.db
+*.sqlite
+*.sqlite3
+
+# Mypy/Pytest cache
+.mypy_cache/
+.pytest_cache/
+
+# OS files
+.DS_Store
+
+# Scripts cache
+scripts/__pycache__/

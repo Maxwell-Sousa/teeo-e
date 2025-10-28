@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Cores principais */
+  --primary-blue: #2386fa;
+  --primary-blue-hover: rgba(35, 134, 250, 0.1);
+  --primary-blue-focus: #2386fa;
+  
+  /* Cores do toggle */
+  --toggle-green: #16b910;
+  --toggle-green-bg: #16b910;
+  --toggle-gray: #6b7280;
+  --toggle-gray-bg: #d1d5db;
+  
+  /* Cores de texto */
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-placeholder: #9ca3af;
+  
+  /* Cores de fundo */
+  --bg-white: #ffffff;
+  --bg-gray-light: #f9fafb;
+  
+  /* Gradientes de background */
+  --bg-gradient-beige: #E9DED3;
+  --bg-gradient-blue: #D6E6ED;
+}
+
+.bg-complex-gradient {
+  background: 
+    /* Gradiente diagonal: azul (top-left) -> transparente (meio) -> bege (bottom-right) */
+    linear-gradient(
+      135deg, 
+      var(--bg-gradient-blue) 0%, 
+      transparent 50%, 
+      var(--bg-gradient-beige) 100%
+    ),
+    /* Gradiente horizontal invertido: bege (left) -> azul (right) */
+    linear-gradient(
+      90deg, 
+      var(--bg-gradient-beige) 0%, 
+      #EDE4DC 50%, 
+      var(--bg-gradient-blue) 100%
+    );
+}
